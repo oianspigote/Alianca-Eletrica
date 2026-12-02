@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #ffffff;
+    font-family: 'Jost';
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    background-image: url(img/background.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.logo {
+    position: absolute;
+    margin-left: 25px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.header {
+    position: absolute;
+    top: 80px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+.menu {
+    position: absolute;
+    right: 40px;
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+}
+.menu p:hover {
+    color: #f5df17;
+    cursor: pointer;
+
+}
+.container{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+}
+
+.modelos {
+    position: absolute;
+    left: 100px;
+    top: 300px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    gap: 20px;
+}
+
+.modelos-texto {
+    text-align: center;
+    line-height: 1.2;
+}
+
+.model {
+    width: 100px;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top;
+    border: 2px solid #ffffff;
+    transition: 0.3s;
+}
+
+.model:hover {
+    transform: scale(1.1);
+    border: 3px solid #f5df17;
+}
+
+.bike{
+    position: absolute;
+    width: 1000px;
+    top: 50px;
+    justify-content: left;
+}
+
+.nome{
+    font-family: "Bowlby One", system-ui;
+    color: #ffffff;
+    font-size: 200px;
+    position: absolute;
+    top: 30px;
+    text-align: center;
+}
+
+.imagem {
+    position: absolute;
+    top: 150px;
+    height: 700px;
+    margin: auto;
+}
+
+
+
+.textos {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    font-size: 25px;
+    top: 300px;
+    right: 100px;
+    text-align: right;
+}
+
+h2 {
+    font-size: 60px;
+    line-height: 1;
+    color: #f5df17;
+    margin-bottom: 50px;
+}
+
+.button {
+    text-decoration: none;
+    font-size: 30px;
+    margin-top: 50px;
+    right: 0px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    align-self: flex-end;
+    border: 2px solid #f5df17;
+    background-color:transparent;
+    color: #f5df17;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #f5df17;
+    color: #1f3fb0;
+    cursor: pointer;
+    transform: scale(1.1);
+}
