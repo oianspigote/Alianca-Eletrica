@@ -57,7 +57,7 @@ Não é necessário instalar nada.
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/SEU-USUARIO/alianca-eletrica.git
+git clone https://github.com/oianspigote/alianca-eletrica.git
 
 # 2. Entre na pasta
 cd alianca-eletrica
