@@ -16,6 +16,7 @@ Catálogo digital para **aluguel e venda de bicicletas elétricas**, desenvolvid
 
 - Seleção de modelo com troca dinâmica de **nome, imagem, título e descrição**
 - Botão de aluguel que gera automaticamente a **mensagem personalizada no WhatsApp** com o modelo escolhido
+- Miniaturas geradas dinamicamente a partir de uma **lista de modelos em JavaScript**
 - Efeitos de *hover* nos modelos e no botão
 - Visual com fundo azul, tipografia em destaque e identidade da marca
 
@@ -32,7 +33,7 @@ Por enquanto são apenas modelos para place holder, logo trocarei para os modelo
 
 - **HTML5**
 - **CSS3** (Flexbox, transições e `aspect-ratio`)
-- **JavaScript** (manipulação do DOM)
+- **JavaScript** (manipulação do DOM, arrays e renderização dinâmica)
 - **Google Fonts** — [Bowlby One](https://fonts.google.com/specimen/Bowlby+One) e [Jost](https://fonts.google.com/specimen/Jost)
 
 ## 📁 Estrutura do projeto
@@ -70,10 +71,24 @@ Se preferir, use a extensão **Live Server** do VS Code para recarregar a págin
 
 ## 🧠 Como funciona a troca de modelos
 
-Cada miniatura chama a função `changeModel()` ao ser clicada:
+Os modelos ficam em uma lista (`array`) no `script.js`. Cada modelo é um objeto:
 
 ```js
-changeModel(nome, titulo, descricao, caminhoDaImagem)
+const modelos = [
+  {
+    nome: "Fusion",
+    titulo: "Performance <br> e Eficiência",
+    descricao: "Descrição do modelo.",
+    imagem: "img/Fusion.webp",
+  },
+  // ...demais modelos
+];
+```
+
+O JavaScript percorre essa lista com `map()` e cria as miniaturas dentro da `div#modelos`. Um único `addEventListener` nessa div detecta o clique em qualquer miniatura e chama:
+
+```js
+changeModel(modelo)
 ```
 
 A função atualiza o conteúdo da página e monta o link do WhatsApp com `encodeURIComponent`, de forma que a mensagem já chega pronta para a loja: *"Olá, quero alugar a [modelo]"*.
@@ -81,13 +96,24 @@ A função atualiza o conteúdo da página e monta o link do WhatsApp com `encod
 ### Adicionando um novo modelo
 
 1. Coloque a imagem do modelo em `img/`
-2. Adicione um novo `<img class="model">` em `index.html` com o `onclick` chamando `changeModel()`
+2. Adicione um novo objeto na lista `modelos` em `script.js`:
+
+```js
+{
+  nome: "NomeDoModelo",
+  titulo: "Título <br> do modelo",
+  descricao: "Descrição do modelo.",
+  imagem: "img/NomeDoModelo.webp",
+},
+```
+
+Não é preciso alterar o `index.html`: a miniatura aparece automaticamente.
 
 ## 🗺️ Roadmap
 
 - [x] Apresentação inicial do projeto
 - [x] Integração com WhatsApp
-- [ ] Página **Homme** (apresentações e promos)
+- [ ] Página **Home** (apresentações e promos)
 - [ ] Página **Aluguel** (planos, valores e condições)
 - [ ] Página **Compra** (preços e especificações)
 - [ ] Página **Sobre**
