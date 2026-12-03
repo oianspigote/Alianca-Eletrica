@@ -1,8 +1,8 @@
-# ⚡ Aliança Elétrica — Catálogo Digital
+# ⚡ Catálogo Digital Aliança Elétrica 
 
 Catálogo digital para **aluguel e venda de bicicletas elétricas**, desenvolvido com HTML, CSS e JavaScript puro. O cliente escolhe o modelo, vê os detalhes e fala direto com a loja pelo WhatsApp.
 
-> 🚧 **Status:** em desenvolvimento. A página inicial (catálogo) já está funcional; as páginas de **Aluguel**, **Compra** e **Sobre** ainda serão criadas.
+> 🚧 **Status:** em desenvolvimento. O projeto atual é apenas uma apresentação; as páginas de **Aluguel**, **Compra** e **Sobre** ainda serão criadas.
 
 ---
 
@@ -20,6 +20,7 @@ Catálogo digital para **aluguel e venda de bicicletas elétricas**, desenvolvid
 - Visual com fundo azul, tipografia em destaque e identidade da marca
 
 ## 🚲 Modelos disponíveis
+Por enquanto são apenas modelos para place holder, logo trocarei para os modelos da loja.
 
 | Modelo | Perfil |
 |--------|--------|
@@ -57,7 +58,7 @@ Não é necessário instalar nada.
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/SEU-USUARIO/alianca-eletrica.git
+git clone https://github.com/oianspigote/alianca-eletrica.git
 
 # 2. Entre na pasta
 cd alianca-eletrica
@@ -84,8 +85,9 @@ A função atualiza o conteúdo da página e monta o link do WhatsApp com `encod
 
 ## 🗺️ Roadmap
 
-- [x] Página inicial com catálogo interativo
+- [x] Apresentação inicial do projeto
 - [x] Integração com WhatsApp
+- [ ] Página **Homme** (apresentações e promos)
 - [ ] Página **Aluguel** (planos, valores e condições)
 - [ ] Página **Compra** (preços e especificações)
 - [ ] Página **Sobre**
